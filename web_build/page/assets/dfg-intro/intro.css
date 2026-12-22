@@ -1,0 +1,15 @@
+[data-dfg-intro] {
+  position: fixed; inset: 0; z-index: 2147483647; display: grid; place-items: center;
+  width: 100%; height: 100%; min-height: 100dvh; box-sizing: border-box;
+  padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+  margin: 0; background: #000; color: #eee; font: 14px/1.5 system-ui, sans-serif;
+  touch-action: none; overflow: auto; isolation: isolate;
+}
+[data-dfg-intro] .dfg-intro-content { display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 100%; text-align: center; }
+[data-dfg-intro] img { display: block; width: min(640px, 85vw, 70vh); max-width: 100%; height: auto; object-fit: contain; }
+[data-dfg-intro] img[hidden] { display: none; }
+[data-dfg-intro] .dfg-intro-name { font-size: 17px; letter-spacing: .08em; }
+[data-dfg-intro] p { margin: 0; max-width: 36em; color: #bbb; }
+[data-dfg-intro] progress { display: block; width: min(280px, 75vw); height: 4px; accent-color: #ddd; }
+[data-dfg-intro] button { margin: 6px 0 0; min-width: 100px; min-height: 44px; padding: 8px 18px; border: 1px solid #666; border-radius: 6px; background: #111; color: #eee; font: inherit; cursor: pointer; }
+[data-dfg-intro] button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
